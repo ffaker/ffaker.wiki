@@ -16,8 +16,6 @@ When you run the test you might get a client: "Donald" from "1600 PA avenue" or 
 
 **Example of FFaker in use**
 
-So basically it will give me a random name, and a random product model, and put it into a Project model under the respective attribute. I have not tested this code, but it will give you a rough idea of how to actually use Ffaker.
-
 ```ruby
 FactoryGirl.define do
   factory :project do
@@ -27,7 +25,14 @@ FactoryGirl.define do
 end
 ```
 
-good luck and i hope this helps you.
+
+When I do something like this:
+
+```ruby
+   project_just_created = create(:project)
+
+   project_just.created.name ## this could return any name. e.g. "Haris Pilton" depending on what the gem randomly selects.
+```
 
 
 
