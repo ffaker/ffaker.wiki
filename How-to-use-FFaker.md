@@ -26,7 +26,7 @@ end
 ```
 
 
-When I do something like this:
+I can then do something like this:
 
 ```ruby
    project_just_created = create(:project)
@@ -36,3 +36,4 @@ When I do something like this:
 
 
 
+Good luck and I hope this helps you.
