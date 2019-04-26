@@ -17,7 +17,7 @@ When you run the test you might get a Project: "Donald" from "1600 PA avenue" or
 **Example of FFaker in use**
 
 ```ruby
-FactoryGirl.define do
+FactoryBot.define do
   factory :project do
     name { FFaker::Name.name }
     no { FFaker::Product.model }
